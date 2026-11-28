@@ -1,6 +1,4 @@
-package modulo1;/* 2. Escreva um código que receba o tamanho do lado de um quadrado,
- * calcule sua área e exiba na tela
- */
+package modulo1;
 
 import java.util.Scanner;
 
