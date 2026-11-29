@@ -18,6 +18,7 @@ public class Exercicio04 {
         } while (num1 == 0);
 
         int resto;
+
         do{
             System.out.printf("Digite um número para dividir por %d: ", num1);
             num2 = scanner.nextInt();
@@ -33,7 +34,5 @@ public class Exercicio04 {
 
             System.out.printf("%d / %d = %d, com resto = %d%n%n", num2, num1, resultado, resto);
         } while (resto == 0);
-
-
     }
 }

@@ -18,9 +18,8 @@ public class Exercicio03 {
             num2 = scanner.nextInt();
 
             if (num2 <= num1) System.out.printf("%n%d não é maior que %d. TENTE NOVAMENTE. %n", num2, num1);
-
         } while (num2 <= num1);
-        
+
         do {
             System.out.print("Escolha entre par e impar: ");
             escolha = scanner.next().trim().toLowerCase();
@@ -28,7 +27,6 @@ public class Exercicio03 {
             if (!(escolha.equals("par")) && !(escolha.equals("impar"))) {
                 System.out.printf("%nValor diferente de par ou impar. TENTE NOVAMENTE. %n");
             }
-
         } while (!(escolha.equals("par")) && !(escolha.equals("impar")));
 
         if (escolha.equals("par")) {
@@ -38,7 +36,6 @@ public class Exercicio03 {
                     System.out.println(i);
                 }
             }
-
         } else if (escolha.equals("impar")) {
             System.out.printf("Impares entre %d e %d:%n", num2, num1);
             for (int i = num2 ; i >= num1; i--){
@@ -46,10 +43,6 @@ public class Exercicio03 {
                     System.out.println(i);
                 }
             }
-
         }
-
-
     }
-
 }
