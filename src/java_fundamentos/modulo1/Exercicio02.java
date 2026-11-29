@@ -1,15 +1,15 @@
-package modulo1;
+package java_fundamentos.modulo1;
 
 import java.util.Scanner;
 
-public class Atividade02 {
+public class Exercicio02 {
     public static void main(String[] args) {
         var scanner = new Scanner(System.in);
 
         System.out.print("Lado do quadrado: ");
         var lado = scanner.nextInt();
 
-        System.out.printf("Área do quadrado: %s.\n", lado*lado);
+        System.out.printf("Área do quadrado: %d.%n", lado*lado);
 
     }
 }

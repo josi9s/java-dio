@@ -1,9 +1,9 @@
-package modulo1;
+package java_fundamentos.modulo1;
 
 import java.time.Year;
 import java.util.Scanner;
 
-public class Atividade01 {
+public class Exercicio01 {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         System.out.print("Digite um nome: ");
@@ -14,6 +14,6 @@ public class Atividade01 {
         int anoNasc = scanner.nextInt();
         int idade = Year.now().getValue() - anoNasc;
 
-        System.out.printf("Olá %s, você tem %s anos.\n", nome, idade);
+        System.out.printf("Olá %s, você tem %d anos.%n", nome, idade);
     }
 }

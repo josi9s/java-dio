@@ -1,8 +1,8 @@
-package modulo1;
+package java_fundamentos.modulo1;
 
 import java.util.Scanner;
 
-public class Atividade04 {
+public class Exercicio04 {
     public static void main(String[] args) {
         var scanner = new Scanner(System.in);
 
@@ -22,7 +22,7 @@ public class Atividade04 {
         if (idade2 > idade1) diferenca = idade2 - idade1;
         else diferenca = idade1 - idade2;
 
-        System.out.printf("\nDiferença de idade entre %s e %s: %s.\n", nome1, nome2, diferenca);
+        System.out.printf("%nDiferença de idade entre %s e %s: %d.%n", nome1, nome2, diferenca);
 
     }
 }

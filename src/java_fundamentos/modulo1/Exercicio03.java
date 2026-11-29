@@ -1,8 +1,8 @@
-package modulo1;
+package java_fundamentos.modulo1;
 
 import java.util.Scanner;
 
-public class Atividade03 {
+public class Exercicio03 {
     public static void main(String[] args) {
         var scanner = new Scanner(System.in);
 
@@ -12,7 +12,7 @@ public class Atividade03 {
         System.out.print("Altura do retângulo: ");
         var altura = scanner.nextInt();
 
-        System.out.printf("Área do retângulo: %s.\n", base*altura);
+        System.out.printf("Área do retângulo: %d.%n", base*altura);
 
     }
 }
