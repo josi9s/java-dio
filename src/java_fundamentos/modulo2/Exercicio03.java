@@ -20,8 +20,7 @@ public class Exercicio03 {
             if (num2 <= num1) System.out.printf("%n%d não é maior que %d. TENTE NOVAMENTE. %n", num2, num1);
 
         } while (num2 <= num1);
-
-
+        
         do {
             System.out.print("Escolha entre par e impar: ");
             escolha = scanner.next().trim().toLowerCase();
