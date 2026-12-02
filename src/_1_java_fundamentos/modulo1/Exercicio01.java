@@ -1,4 +1,4 @@
-package java_fundamentos.modulo1;
+package _1_java_fundamentos.modulo1;
 
 import java.time.Year;
 import java.util.Scanner;

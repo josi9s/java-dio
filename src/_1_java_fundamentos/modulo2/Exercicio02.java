@@ -1,4 +1,4 @@
-package java_fundamentos.modulo2;
+package _1_java_fundamentos.modulo2;
 
 import java.util.Scanner;
 

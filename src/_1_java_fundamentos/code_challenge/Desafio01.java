@@ -1,4 +1,4 @@
-package java_fundamentos.code_challenge;
+package _1_java_fundamentos.code_challenge;
 
 import java.util.Scanner;
 
