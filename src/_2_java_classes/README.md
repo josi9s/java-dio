@@ -15,12 +15,12 @@ Simulação de uma conta bancária com gerenciamento de saldo e cheque especial.
 * Sacar dinheiro
 * Pagar um boleto
 * Verificar se a conta está usando cheque especial
-
+  
 **Regras de negócio:**
 * A conta possui um limite de cheque especial somado ao saldo disponível.
 * O valor do cheque especial é definido na criação da conta, conforme o depósito inicial:
-  * Depósito de $\text{R\$ } 500,00$ ou menos: cheque especial de $\text{R\$ } 50,00$.
-  * Depósito acima de $\text{R\$ } 500,00$: cheque especial equivalente a $50\%$ do valor depositado.
+  * Depósito de $\text{R}\$ 500,00$ ou menos: cheque especial de $\text{R}\$ 50,00$.
+  * Depósito acima de $\text{R}\$ 500,00$: cheque especial equivalente a $50\%$ do valor depositado.
 * Caso o cheque especial seja utilizado, assim que possível a conta cobra uma taxa de $20\%$ sobre o valor usado do cheque especial.
 
 ---
